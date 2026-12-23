@@ -7,7 +7,7 @@ public record ParkingRequest(
         @NotNull(message = "vehicleType là bắt buộc")
         VehicleType vehicleType,
 
-        @NotNull(message = "minutes là bắt buộc")
-        @Min(value = 1, message = "minutes phải từ 1 trở lên")
+        @NotNull(message = "thời gian gửi không được để trống")
+        @Min(value = 1, message = "thời gian gửi phải từ 1 phút trở lên")
         Integer minutes) {
 }
